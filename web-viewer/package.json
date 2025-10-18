@@ -1,0 +1,12 @@
+{
+  "name": "mypa-web-viewer",
+  "version": "1.0.0",
+  "description": "Web documentation viewer for MYPA iOS app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
