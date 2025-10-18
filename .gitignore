@@ -1,0 +1,23 @@
+# Node.js
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Swift
+.DS_Store
+.build/
+.swiftpm/
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+xcuserdata/
+DerivedData/
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+
+# Logs
+/tmp/logs/
+*.log
+
+# Environment
+.env
+.env.local
