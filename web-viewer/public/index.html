@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MYPA - iOS Voice Assistant App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎤 MYPA</h1>
+            <p class="subtitle">My Personal Assistant - Voice-Controlled iOS App</p>
+        </header>
+
+        <div class="content">
+            <div class="sidebar">
+                <h2>Project Files</h2>
+                <div id="file-tree" class="file-tree">
+                    <div class="loading">Loading files...</div>
+                </div>
+            </div>
+
+            <div class="main-content">
+                <div class="welcome" id="welcome">
+                    <h2>Welcome to MYPA</h2>
+                    <p>A voice-controlled iOS personal assistant app for scheduling, task reminders, and personalized notifications.</p>
+                    
+                    <div class="features">
+                        <h3>✨ Features</h3>
+                        <ul>
+                            <li>🎙️ <strong>Voice Commands</strong>: Natural language task creation</li>
+                            <li>📝 <strong>Task Management</strong>: Create and organize tasks</li>
+                            <li>🔔 <strong>Smart Notifications</strong>: Timely reminders</li>
+                            <li>🗣️ <strong>Voice Feedback</strong>: Audio confirmations</li>
+                            <li>🧠 <strong>NLP Processing</strong>: Understands complex commands</li>
+                        </ul>
+                    </div>
+
+                    <div class="examples">
+                        <h3>🎯 Voice Command Examples</h3>
+                        <div class="command-examples">
+                            <div class="command">"Remind me to buy groceries tomorrow"</div>
+                            <div class="command">"Create a task call mom at 5pm"</div>
+                            <div class="command">"Schedule meeting with team today"</div>
+                            <div class="command">"Add task finish project tonight"</div>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack">
+                        <h3>🛠️ Technologies</h3>
+                        <div class="tech-grid">
+                            <span class="tech-badge">SwiftUI</span>
+                            <span class="tech-badge">Speech Framework</span>
+                            <span class="tech-badge">AVFoundation</span>
+                            <span class="tech-badge">UserNotifications</span>
+                            <span class="tech-badge">Natural Language</span>
+                            <span class="tech-badge">Combine</span>
+                        </div>
+                    </div>
+
+                    <div class="instructions">
+                        <h3>📱 How to Use in Xcode</h3>
+                        <ol>
+                            <li>Download/copy the <code>MYPA-iOS</code> folder to your Mac</li>
+                            <li>Open Xcode and create a new iOS App project</li>
+                            <li>Copy all files from <code>Sources/MYPA</code> into your project</li>
+                            <li>Add the Info.plist permissions to your project</li>
+                            <li>Build and run on iOS 16.0 or later</li>
+                        </ol>
+                    </div>
+
+                    <div class="note">
+                        <p><strong>Note:</strong> Click on any file in the sidebar to view its source code. All voice processing happens on-device for privacy.</p>
+                    </div>
+                </div>
+
+                <div class="code-viewer" id="code-viewer" style="display: none;">
+                    <div class="code-header">
+                        <h2 id="current-file">File Name</h2>
+                        <button class="back-btn" onclick="showWelcome()">← Back to Overview</button>
+                    </div>
+                    <pre><code id="code-content" class="language-swift"></code></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
