@@ -32,6 +32,11 @@ class TaskManager: ObservableObject {
     func toggleTaskCompletion(_ task: Task) {
         var updatedTask = task
         updatedTask.isCompleted.toggle()
+        
+        if updatedTask.isCompleted, let notificationId = updatedTask.notificationId {
+            NotificationManager.shared.cancelNotification(identifier: notificationId)
+        }
+        
         updateTask(updatedTask)
     }
     
